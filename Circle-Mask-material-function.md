@@ -1,1 +1,0 @@
-# Circle Mask material function
